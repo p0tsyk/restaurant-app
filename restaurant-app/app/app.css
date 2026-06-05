@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #FFFAEB;
+  color: #F4980C;
+  font-family:
+  "Pacifico",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+ Arial,
+"Noto Sans",
+sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  html,
+  body {  
+  color-scheme: dark;
+  }
+}
+@theme {
+  --color-xo-wknd-50: #fff7ec;
+  --color-xo-wknd-100: #ffeed3;
+  --color-xo-wknd-200: #ffdaa5;
+  --color-xo-wknd-400: #ff9832;
+  --color-xo-wknd-600: #eb5c00;
+  --color-xo-wknd-700: #cc4702;
+  --color-xo-wknd-800: #a1380b;
+  --color-xo-wknd-900: #82300c;
+  --color-xo-wknd-950: #461604;
+}
